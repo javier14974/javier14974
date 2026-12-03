@@ -1,7 +1,7 @@
 <h1 align="center">Hola 👋 Soy Javier Rios Rojas</h1>
 
 <p align="center">
-  <strong>Desarrollador Full-Stack | Especialista en Integración de IA Generativa</strong>
+  <strong>Desarrollador Full-Stack | Integración de IA Generativa & Microservicios</strong>
 </p>
 
 ---
@@ -10,33 +10,29 @@
 
 🎓 Analista Programador (INACAP)
 📍 Talca, Chile
-🚀 **Enfocado en:** Desarrollo web escalable, arquitectura cliente-servidor e integración de modelos de IA (LLMs).
-💡 **Experiencia actual:** Liderando el rediseño y automatización con IA en entornos empresariales.
+🚀 **Enfocado en:** Desarrollo web escalable, arquitectura de microservicios, automatización de procesos e integración de IA Generativa (LLMs).
+💡 **Experiencia actual:** Desarrollando y manteniendo microservicios en Python y automatizando flujos con IA en entornos productivos.
 
 ---
 
 ## 💼 Experiencia Profesional
 
+### **Desarrollador de Software | TecnoAndina**
+*Jul 2026 - Actualidad*
+
+- **Microservicios y Automatización:** Desarrollo y mantenimiento de microservicios en Python (`FastAPI` y `Django`) y automatización de estados de centros y jaulas según ciclos productivos.
+- **IA Aplicada a Datos y Audio:** Integración de IA para procesar grabaciones de audio almacenadas en Azure Blob Storage y extraer métricas y KPIs de forma automatizada.
+- **Entorno y Flujo de Trabajo:** Trabajo sobre **Azure** y **Azure DevOps**, apoyándome en herramientas de desarrollo asistido por IA como Claude Code, MCP y Cursor.
+
 ### **Desarrollador de Software | Holding Grupo Firma**
-*Ene 2026 - Actualidad*
+*Ene 2026 - Jul 2026*
 
-*   **Optimización y Escalabilidad:** Rediseño de la plataforma *AutosYa* utilizando **Angular** y **NestJS**, bajo principios SOLID y Clean Code.
-*   **Integración de IA Generativa:**
-    *   Desarrollo de funcionalidades 360° y personalización visual en tiempo real usando modelos de imagen (Gemini 3.1).
-    *   Automatización de gestión de actas corporativas mediante la integración de **Fathom API** y **Gemini 2.5 Flash** vía OpenRouter.
-    *   Optimización de flujos comerciales (CRM Walcu) mediante agentes de IA y técnicas de *prompt engineering*.
-*   **Gestión de APIs:** Testing exhaustivo con **Bruno** y desarrollo de servicios REST para la orquestación de flujos de datos.
-
----
-
-## 🏥 Proyecto Destacado — HOSTI
-
-**HOSTI** es una plataforma de gestión médica con arquitectura Cliente-Servidor.
-
-*   **Frontend:** Angular
-*   **Backend:** Django / Python
-*   **Base de Datos:** MySQL
-*   **Seguridad:** Autenticación JWT y diseño de APIs REST robustas.
+- **Optimización y Escalabilidad:** Lideré el rediseño, optimización y nuevas funcionalidades de la plataforma *AutosYa* con **Angular** y **NestJS**, aplicando principios SOLID y Clean Code.
+- **Integración de IA Generativa:**
+  - Desarrollo de visualización 360° y personalización visual en tiempo real con modelos de imagen (Gemini 3.1) vía OpenRouter.
+  - Automatización de gestión y envío de actas ejecutivas mediante **Fathom API** y **Gemini 2.5 Flash** con *prompt engineering*.
+  - Automatización de flujos de captación de leads integrando servicios de IA con el CRM Walcu.
+- **Gestión de APIs:** Desarrollo, consumo y testing de APIs REST con **Bruno** en entornos ágiles (Scrum).
 
 ---
 
@@ -48,6 +44,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
 </p>
 
@@ -58,8 +55,10 @@
 <img src="https://img.shields.io/badge/Prompt_Engineering-FF6F00?style=for-the-badge" />
 </p>
 
-### Herramientas & Bases de Datos
+### Cloud, Bases de Datos & Herramientas
 <p>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
